@@ -1,0 +1,31 @@
+{
+  "view_type": "operator_progress",
+  "generated_at": "2026-06-21T16:38:54.909Z",
+  "current_checkpoint": {
+    "stage": "frontier-definition-needed",
+    "frontier_task_id": null,
+    "summary": "The runtime is frontier-definition-needed.",
+    "artifact_ref": ".aof/goals/next-value-slice.json"
+  },
+  "previous_checkpoint": {
+    "summary": "TASK-001 was the latest completed checkpoint.",
+    "artifact_ref": ".aof/tasks/done/TASK-001.json"
+  },
+  "changes_since_last_checkpoint": [
+    {
+      "kind": "completed-task",
+      "summary": "TASK-001 completed: Deliver executable QIF baseline",
+      "artifact_ref": ".aof/tasks/done/TASK-001.json"
+    },
+    {
+      "kind": "goal-refresh",
+      "summary": "Add QIF negative fixtures and a real-case discovery packet.",
+      "artifact_ref": ".aof/goals/next-value-slice.json"
+    }
+  ],
+  "progress_answer": {
+    "what_changed": "TASK-001 completed: Deliver executable QIF baseline Add QIF negative fixtures and a real-case discovery packet.",
+    "why_it_matters": "The runtime still needs a concrete current frontier to make progress legible.",
+    "next_checkpoint": "Open an implementation task for the current frontier: Add QIF negative fixtures and a real-case discovery packet."
+  }
+}

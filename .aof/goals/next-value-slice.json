@@ -1,0 +1,9 @@
+{
+  "goal_type": "next-value-slice",
+  "content": "Add QIF negative fixtures and a real-case discovery packet.",
+  "updated_at": "2026-06-21T16:37:24.129Z",
+  "agreed_with_human": null,
+  "source_session_id": "SESS-MQO00FSS-ZXQN1D",
+  "source_decision_record_id": null,
+  "declared_complete_at": "2026-06-21T16:37:24.129Z"
+}

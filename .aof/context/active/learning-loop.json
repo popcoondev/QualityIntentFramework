@@ -1,0 +1,51 @@
+{
+  "snapshot_type": "aof-learning-loop",
+  "snapshot_format_version": 1,
+  "organization_ref": ".aof/organization.json",
+  "generated_at": "2026-06-21T16:38:54.899Z",
+  "latest_outcome": {
+    "source_session_id": "SESS-MQO00FSS-ZXQN1D",
+    "report_id": "OUT-MQO0F40U-GZIG4P",
+    "result": "success",
+    "observed_at": "2026-06-21T16:37:24.125Z",
+    "note": "Delivered first executable QIF baseline with docs, schema, sample package, validator, AOF review evidence, and passing validation.",
+    "signal_ref": ".aof/artifacts/council/council-review-packet-qif.json"
+  },
+  "latest_self_audit": {
+    "audit_id": "FSA-QIF-001",
+    "recorded_at": "2026-06-21T16:35:48.318Z",
+    "summary": "The first executable baseline exists and validates: docs, schema, sample package, validator, and AOF evidence chain are present.",
+    "detected_gap": "The baseline uses a sample package rather than a corpus from a real organization; future validation should add negative fixtures and real case-derived Quality Intents.",
+    "result_state": "active",
+    "next_action": "Add a real or synthetic multi-source case corpus and negative validation fixtures in the next value slice.",
+    "related_task_ids": [
+      "TASK-001"
+    ]
+  },
+  "current_next_value_slice": {
+    "content": "Add QIF negative fixtures and a real-case discovery packet.",
+    "updated_at": "2026-06-21T16:37:24.129Z",
+    "declared_complete_at": "2026-06-21T16:37:24.129Z",
+    "source_session_id": "SESS-MQO00FSS-ZXQN1D",
+    "source_decision_record_id": null
+  },
+  "improvement_proposal": {
+    "proposal_basis": "framework-self-audit",
+    "proposed_focus": "Add a real or synthetic multi-source case corpus and negative validation fixtures in the next value slice.",
+    "related_task_ids": [
+      "TASK-001"
+    ],
+    "open_task_count": 0
+  },
+  "learning_state": {
+    "has_outcome_evidence": true,
+    "has_self_audit": true,
+    "has_next_value_slice": true,
+    "loop_state": "improving"
+  },
+  "observations": [
+    "Current next value slice: Add QIF negative fixtures and a real-case discovery packet.",
+    "Latest self-audit next action: Add a real or synthetic multi-source case corpus and negative validation fixtures in the next value slice.",
+    "Latest outcome result: success"
+  ]
+}

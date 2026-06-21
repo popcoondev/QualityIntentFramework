@@ -1,0 +1,15 @@
+{
+  "audit_type": "framework-self-audit",
+  "recorded_at": "2026-06-21T16:35:48.318Z",
+  "audit_id": "FSA-QIF-001",
+  "scope": "QIF baseline self-review",
+  "summary": "The first executable baseline exists and validates: docs, schema, sample package, validator, and AOF evidence chain are present.",
+  "detected_gap": "The baseline uses a sample package rather than a corpus from a real organization; future validation should add negative fixtures and real case-derived Quality Intents.",
+  "result_state": "active",
+  "next_action": "Add a real or synthetic multi-source case corpus and negative validation fixtures in the next value slice.",
+  "related_task_ids": [
+    "TASK-001"
+  ],
+  "source_session_id": "SESS-MQO00FSS-ZXQN1D",
+  "source_decision_record_id": "DEC-MQO0370N-32YV2X"
+}
