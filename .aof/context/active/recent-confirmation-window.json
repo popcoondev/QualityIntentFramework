@@ -1,36 +1,36 @@
 {
   "window_type": "recent-confirmation-window",
-  "updated_at": "2026-06-21T16:35:48.347Z",
+  "updated_at": "2026-06-21T17:15:05.054Z",
   "entries": [
     {
       "question": "How should improvement success be judged: which metric or end state matters most?",
-      "answer": "Success: humans and AI agents can discover Quality Intents from documents, history, operations, or expertise; collect evidence; calculate confidence; produce verdicts; govern lifecycle changes; and validate outputs against machine-readable acceptance criteria.",
-      "recorded_at": "2026-06-21T16:26:09.963Z",
+      "answer": "Success: a non-expert human or AI agent can apply extracted decision patterns to unseen cases with acceptable agreement, explicit cues, concerns, loss boundaries, applicability limits, evidence needs, counterexamples, and governance-based revision.",
+      "recorded_at": "2026-06-21T17:06:18.428Z",
       "expectation_state": "runtime captured first-round clarification answers and can proceed to need validation",
       "mismatch_state": null,
       "scale_direction": "complete need validation before planning",
-      "source_session_id": "SESS-MQO00FSS-ZXQN1D",
+      "source_session_id": "SESS-MQO1FUI2-48HHS2",
       "source_decision_record_id": null
     },
     {
       "question": "need validation で何が確定したか",
-      "answer": "The raw request is accepted only after reframing: it is not a generic project to build everything, but a first executable framework slice consisting of canonical model, workflows, schemas, sample, validator, and governance evidence.",
-      "recorded_at": "2026-06-21T16:28:08.138Z",
-      "expectation_state": "reframed",
+      "answer": "The raw preservation request was reframed from generic know-how capture into a reproducible decision-pattern framework grounded in concrete judgments and bounded by governance.",
+      "recorded_at": "2026-06-21T17:08:07.133Z",
+      "expectation_state": "validated",
       "mismatch_state": null,
       "scale_direction": "advance toward planning",
-      "source_session_id": "SESS-MQO00FSS-ZXQN1D",
-      "source_decision_record_id": "DEC-MQO0370N-32YV2X"
+      "source_session_id": "SESS-MQO1FUI2-48HHS2",
+      "source_decision_record_id": "DEC-MQO1IM30-0T04IG"
     },
     {
       "question": "framework self-audit で次に残る gap は何か",
-      "answer": "The baseline uses a sample package rather than a corpus from a real organization; future validation should add negative fixtures and real case-derived Quality Intents.",
-      "recorded_at": "2026-06-21T16:35:48.347Z",
-      "expectation_state": "The first executable baseline exists and validates: docs, schema, sample package, validator, and AOF evidence chain are present.",
-      "mismatch_state": "The baseline uses a sample package rather than a corpus from a real organization; future validation should add negative fixtures and real case-derived Quality Intents.",
-      "scale_direction": "Add a real or synthetic multi-source case corpus and negative validation fixtures in the next value slice.",
-      "source_session_id": "SESS-MQO00FSS-ZXQN1D",
-      "source_decision_record_id": "DEC-MQO0370N-32YV2X"
+      "answer": "The baseline still uses a compact synthetic corpus; it does not yet include disagreement-rate studies or a larger real organizational case library.",
+      "recorded_at": "2026-06-21T17:15:05.054Z",
+      "expectation_state": "The expert judgment extension now has a domain-general entity model, workflows, schema, sample cross-domain package, and validator connected to QIF derivation.",
+      "mismatch_state": "The baseline still uses a compact synthetic corpus; it does not yet include disagreement-rate studies or a larger real organizational case library.",
+      "scale_direction": "Add multi-expert disagreement fixtures and a real or synthetic larger case corpus for inference and reproduction stress-testing.",
+      "source_session_id": "SESS-MQO1FUI2-48HHS2",
+      "source_decision_record_id": "DEC-MQO1IM30-0T04IG"
     }
   ]
 }

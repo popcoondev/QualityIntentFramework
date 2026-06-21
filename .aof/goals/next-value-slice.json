@@ -1,9 +1,9 @@
 {
   "goal_type": "next-value-slice",
-  "content": "Add QIF negative fixtures and a real-case discovery packet.",
-  "updated_at": "2026-06-21T16:37:24.129Z",
+  "content": "Add multi-expert disagreement fixtures and a larger case corpus for expert-judgment validation.",
+  "updated_at": "2026-06-21T17:15:05.055Z",
   "agreed_with_human": null,
-  "source_session_id": "SESS-MQO00FSS-ZXQN1D",
-  "source_decision_record_id": null,
-  "declared_complete_at": "2026-06-21T16:37:24.129Z"
+  "source_session_id": "SESS-MQO1FUI2-48HHS2",
+  "source_decision_record_id": "DEC-MQO1IM30-0T04IG",
+  "declared_complete_at": null
 }

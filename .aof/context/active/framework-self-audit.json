@@ -1,15 +1,15 @@
 {
   "audit_type": "framework-self-audit",
-  "recorded_at": "2026-06-21T16:35:48.318Z",
-  "audit_id": "FSA-QIF-001",
-  "scope": "QIF baseline self-review",
-  "summary": "The first executable baseline exists and validates: docs, schema, sample package, validator, and AOF evidence chain are present.",
-  "detected_gap": "The baseline uses a sample package rather than a corpus from a real organization; future validation should add negative fixtures and real case-derived Quality Intents.",
+  "recorded_at": "2026-06-21T17:15:05.048Z",
+  "audit_id": "FSA-EJF-001",
+  "scope": "expert judgment baseline self-review",
+  "summary": "The expert judgment extension now has a domain-general entity model, workflows, schema, sample cross-domain package, and validator connected to QIF derivation.",
+  "detected_gap": "The baseline still uses a compact synthetic corpus; it does not yet include disagreement-rate studies or a larger real organizational case library.",
   "result_state": "active",
-  "next_action": "Add a real or synthetic multi-source case corpus and negative validation fixtures in the next value slice.",
+  "next_action": "Add multi-expert disagreement fixtures and a real or synthetic larger case corpus for inference and reproduction stress-testing.",
   "related_task_ids": [
-    "TASK-001"
+    "TASK-002"
   ],
-  "source_session_id": "SESS-MQO00FSS-ZXQN1D",
-  "source_decision_record_id": "DEC-MQO0370N-32YV2X"
+  "source_session_id": "SESS-MQO1FUI2-48HHS2",
+  "source_decision_record_id": "DEC-MQO1IM30-0T04IG"
 }

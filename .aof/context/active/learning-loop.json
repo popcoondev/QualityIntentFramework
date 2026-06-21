@@ -2,38 +2,38 @@
   "snapshot_type": "aof-learning-loop",
   "snapshot_format_version": 1,
   "organization_ref": ".aof/organization.json",
-  "generated_at": "2026-06-21T16:38:54.899Z",
+  "generated_at": "2026-06-21T22:38:26.818Z",
   "latest_outcome": {
-    "source_session_id": "SESS-MQO00FSS-ZXQN1D",
-    "report_id": "OUT-MQO0F40U-GZIG4P",
+    "source_session_id": "SESS-MQO1FUI2-48HHS2",
+    "report_id": "OUT-MQO1RKKB-6VQZ62",
     "result": "success",
-    "observed_at": "2026-06-21T16:37:24.125Z",
-    "note": "Delivered first executable QIF baseline with docs, schema, sample package, validator, AOF review evidence, and passing validation.",
-    "signal_ref": ".aof/artifacts/council/council-review-packet-qif.json"
+    "observed_at": "2026-06-21T17:15:05.050Z",
+    "note": "Delivered the first executable expert judgment extraction baseline with docs, schema, sample cases, validator, and AOF evidence linking tacit judgment to QIF derivation.",
+    "signal_ref": ".aof/artifacts/execution/team-outputs/TOUT-EJF-REVIEW.json"
   },
   "latest_self_audit": {
-    "audit_id": "FSA-QIF-001",
-    "recorded_at": "2026-06-21T16:35:48.318Z",
-    "summary": "The first executable baseline exists and validates: docs, schema, sample package, validator, and AOF evidence chain are present.",
-    "detected_gap": "The baseline uses a sample package rather than a corpus from a real organization; future validation should add negative fixtures and real case-derived Quality Intents.",
+    "audit_id": "FSA-EJF-001",
+    "recorded_at": "2026-06-21T17:15:05.048Z",
+    "summary": "The expert judgment extension now has a domain-general entity model, workflows, schema, sample cross-domain package, and validator connected to QIF derivation.",
+    "detected_gap": "The baseline still uses a compact synthetic corpus; it does not yet include disagreement-rate studies or a larger real organizational case library.",
     "result_state": "active",
-    "next_action": "Add a real or synthetic multi-source case corpus and negative validation fixtures in the next value slice.",
+    "next_action": "Add multi-expert disagreement fixtures and a real or synthetic larger case corpus for inference and reproduction stress-testing.",
     "related_task_ids": [
-      "TASK-001"
+      "TASK-002"
     ]
   },
   "current_next_value_slice": {
-    "content": "Add QIF negative fixtures and a real-case discovery packet.",
-    "updated_at": "2026-06-21T16:37:24.129Z",
-    "declared_complete_at": "2026-06-21T16:37:24.129Z",
-    "source_session_id": "SESS-MQO00FSS-ZXQN1D",
-    "source_decision_record_id": null
+    "content": "Add multi-expert disagreement fixtures and a larger case corpus for expert-judgment validation.",
+    "updated_at": "2026-06-21T17:15:05.055Z",
+    "declared_complete_at": null,
+    "source_session_id": "SESS-MQO1FUI2-48HHS2",
+    "source_decision_record_id": "DEC-MQO1IM30-0T04IG"
   },
   "improvement_proposal": {
     "proposal_basis": "framework-self-audit",
-    "proposed_focus": "Add a real or synthetic multi-source case corpus and negative validation fixtures in the next value slice.",
+    "proposed_focus": "Add multi-expert disagreement fixtures and a real or synthetic larger case corpus for inference and reproduction stress-testing.",
     "related_task_ids": [
-      "TASK-001"
+      "TASK-002"
     ],
     "open_task_count": 0
   },
@@ -44,8 +44,8 @@
     "loop_state": "improving"
   },
   "observations": [
-    "Current next value slice: Add QIF negative fixtures and a real-case discovery packet.",
-    "Latest self-audit next action: Add a real or synthetic multi-source case corpus and negative validation fixtures in the next value slice.",
+    "Current next value slice: Add multi-expert disagreement fixtures and a larger case corpus for expert-judgment validation.",
+    "Latest self-audit next action: Add multi-expert disagreement fixtures and a real or synthetic larger case corpus for inference and reproduction stress-testing.",
     "Latest outcome result: success"
   ]
 }

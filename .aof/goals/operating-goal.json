@@ -1,9 +1,9 @@
 {
   "goal_type": "operating-goal",
-  "content": "Create a domain-general, AI-verifiable operational baseline for Quality Intent Framework that models quality intent, evidence, confidence, verdicts, discovery, evaluation, governance, and acceptance without reducing quality to activity volume.",
-  "updated_at": "2026-06-21T16:28:08.137Z",
+  "content": "Convert tacit expert judgments into case-grounded, reproducible decision patterns and quality intent derivations that humans and AI can apply to new cases with explicit cues, concerns, loss boundaries, evidence needs, and governance.",
+  "updated_at": "2026-06-21T17:08:07.120Z",
   "agreed_with_human": true,
-  "source_session_id": "SESS-MQO00FSS-ZXQN1D",
-  "source_decision_record_id": "DEC-MQO0370N-32YV2X",
+  "source_session_id": "SESS-MQO1FUI2-48HHS2",
+  "source_decision_record_id": "DEC-MQO1IM30-0T04IG",
   "declared_complete_at": null
 }

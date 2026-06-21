@@ -166,3 +166,70 @@ Decision reason:
 - Outcome `OUT-MQO0F40U-GZIG4P` is recorded as `success` with signal ref `.aof/artifacts/council/council-review-packet-qif.json`.
 - `TASK-001` is done: deliver executable QIF baseline.
 - The runtime frontier is now `frontier-definition-needed`; the next checkpoint is to open an implementation task for negative fixtures and a real-case discovery packet.
+
+## Expert Judgment Extension
+
+This repository then opened a new runtime-backed slice for expert judgment extraction and operationalization.
+
+Runtime session:
+
+- Session: `.aof/sessions/SESS-MQO1FUI2-48HHS2.json`
+- Framing decision: `.aof/decisions/DEC-MQO1G6WX-SPJ4DO.md`
+- Planning decision: `.aof/decisions/DEC-MQO1IM30-0T04IG.md`
+
+Need validation artifacts:
+
+- Problem Statement: `.aof/artifacts/need-validation/problem-statements/PST-EJF-001.json`
+- Value Hypothesis: `.aof/artifacts/need-validation/value-hypotheses/VHY-EJF-001.json`
+- Alternative Analysis: `.aof/artifacts/need-validation/alternative-analyses/ALT-EJF-001.json`
+- Discovery Handoff: `.aof/artifacts/discovery/handoffs/DHO-EJF-001.json`
+- Need Validation Record: `.aof/artifacts/need-validation/records/NVR-EJF-001.json`
+- Project Charter: `.aof/artifacts/need-validation/project-charters/PCH-EJF-001.json`
+
+Direction artifacts:
+
+- Situation assessment: `.aof/artifacts/runtime/expert-judgment-situation-assessment.json`
+- Planning council packet: `.aof/artifacts/council/expert-judgment-planning-council.json`
+
+Decision reason:
+
+- The raw need was not treated as generic knowledge capture.
+- The validated need is narrower: transform tacit expert judgments into case-grounded decision patterns, applicability boundaries, reproduction tests, and QIF quality intent derivations.
+- Out of scope remains explicit: surveillance, blame assignment, checklist-only reduction, and metric substitution.
+
+Review artifacts:
+
+- Review council packet: `.aof/artifacts/council/expert-judgment-review-council.json`
+- Builder review result: `.aof/artifacts/execution/role-results/RRES-EJF-BUILDER-REVIEW.json`
+- Visionary review result: `.aof/artifacts/execution/role-results/RRES-EJF-VISIONARY-REVIEW.json`
+- Guardian review result: `.aof/artifacts/execution/role-results/RRES-EJF-GUARDIAN-REVIEW.json`
+- Role join: `.aof/artifacts/execution/role-joins/RJOIN-EJF-REVIEW.json`
+- Team output: `.aof/artifacts/execution/team-outputs/TOUT-EJF-REVIEW.json`
+
+Review reason:
+
+- Builder approved because the slice is executable through spec, schema, sample package, and validator.
+- Visionary approved because the framework preserves context, exceptions, and loss boundaries instead of flattening expertise into abstract advice.
+- Guardian approved because inferred patterns remain provisional, unseen-case reproduction is required, and surveillance or authority-only misuse is blocked.
+
+Self-review artifacts:
+
+- Self audit: `.aof/context/active/framework-self-audit.json`
+- Learning loop snapshot: `.aof/context/active/learning-loop.json`
+
+Self-review reason:
+
+- The baseline is operational and domain-general.
+- The main remaining gap is external depth: larger corpora and disagreement fixtures are still future work.
+
+Retrospective artifacts:
+
+- Outcome report in session: `.aof/sessions/SESS-MQO1FUI2-48HHS2.json`
+- Completed task: `.aof/tasks/done/TASK-002.json`
+- Operator progress: `.aof/artifacts/runtime/operator-progress-qif.json`
+
+Retrospective reason:
+
+- Outcome `OUT-MQO1RKKB-6VQZ62` is recorded as `success`.
+- `TASK-002` is done.
+- The next frontier is explicit: add multi-expert disagreement fixtures and a larger case corpus for expert-judgment validation.
