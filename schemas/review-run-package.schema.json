@@ -1,0 +1,262 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/qif/schemas/review-run-package.schema.json",
+  "title": "QIF Review Run Package",
+  "type": "object",
+  "required": [
+    "packageType",
+    "runtimeVersion",
+    "packageId",
+    "evaluationTargets",
+    "qualityIntents",
+    "decisionPatterns",
+    "applicabilityRules",
+    "evidenceItems",
+    "indicators",
+    "governanceTriggers",
+    "reviewRuns"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "packageType": { "const": "review-run" },
+    "runtimeVersion": { "type": "string" },
+    "packageId": { "type": "string" },
+    "evaluationTargets": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/evaluationTarget" }
+    },
+    "qualityIntents": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/qualityIntent" }
+    },
+    "decisionPatterns": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/decisionPattern" }
+    },
+    "applicabilityRules": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/applicabilityRule" }
+    },
+    "evidenceItems": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/evidenceItem" }
+    },
+    "indicators": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/indicator" }
+    },
+    "governanceTriggers": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/governanceTrigger" }
+    },
+    "reviewRuns": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/reviewRun" }
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Z]+-[A-Z0-9-]+$"
+    },
+    "refArray": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/id" },
+      "minItems": 1
+    },
+    "score": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "evaluationTarget": {
+      "type": "object",
+      "required": ["id", "title", "domain", "artifactType", "context", "stakeholderImpact", "operationalImpact"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "title": { "type": "string" },
+        "domain": { "type": "string" },
+        "artifactType": { "type": "string" },
+        "context": { "type": "string" },
+        "stakeholderImpact": {
+          "type": "array",
+          "items": { "type": "string" },
+          "minItems": 1
+        },
+        "operationalImpact": { "type": "string" }
+      }
+    },
+    "qualityIntent": {
+      "type": "object",
+      "required": ["id", "statement", "lossBoundary"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "statement": { "type": "string" },
+        "lossBoundary": { "type": "string" }
+      }
+    },
+    "decisionPattern": {
+      "type": "object",
+      "required": ["id", "title", "applicableContext"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "title": { "type": "string" },
+        "applicableContext": { "type": "string" }
+      }
+    },
+    "applicabilityRule": {
+      "type": "object",
+      "required": [
+        "id",
+        "targetRef",
+        "matchedContext",
+        "matchedStakeholderRefs",
+        "matchedRiskRefs",
+        "matchedDomain",
+        "matchedLossBoundaryRefs",
+        "matchedArtifactTypes",
+        "matchedOperationalImpacts",
+        "selectedIntentRefs",
+        "selectedDecisionPatternRefs",
+        "selectionRationale"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "targetRef": { "$ref": "#/$defs/id" },
+        "matchedContext": { "type": "string" },
+        "matchedStakeholderRefs": {
+          "type": "array",
+          "items": { "type": "string" },
+          "minItems": 1
+        },
+        "matchedRiskRefs": {
+          "type": "array",
+          "items": { "type": "string" },
+          "minItems": 1
+        },
+        "matchedDomain": { "type": "string" },
+        "matchedLossBoundaryRefs": {
+          "type": "array",
+          "items": { "type": "string" },
+          "minItems": 1
+        },
+        "matchedArtifactTypes": {
+          "type": "array",
+          "items": { "type": "string" },
+          "minItems": 1
+        },
+        "matchedOperationalImpacts": {
+          "type": "array",
+          "items": { "type": "string" },
+          "minItems": 1
+        },
+        "selectedIntentRefs": { "$ref": "#/$defs/refArray" },
+        "selectedDecisionPatternRefs": { "$ref": "#/$defs/refArray" },
+        "selectionRationale": { "type": "string" }
+      }
+    },
+    "evidenceItem": {
+      "type": "object",
+      "required": ["id", "targetRef", "finding", "polarity", "confidence"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "targetRef": { "$ref": "#/$defs/id" },
+        "finding": { "type": "string" },
+        "polarity": { "enum": ["supports", "contradicts", "mixed"] },
+        "confidence": { "$ref": "#/$defs/score" }
+      }
+    },
+    "indicator": {
+      "type": "object",
+      "required": ["id", "name", "metricKind", "interpretation", "linkedIntentRef"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "name": { "type": "string" },
+        "metricKind": { "enum": ["activity-count", "outcome", "risk-signal", "experience-signal", "control-signal"] },
+        "interpretation": { "enum": ["evidence-only", "quality-itself"] },
+        "linkedIntentRef": { "$ref": "#/$defs/id" }
+      }
+    },
+    "verdict": {
+      "type": "object",
+      "required": ["intentRef", "decision", "confidence", "evidenceRefs", "residualRisk"],
+      "additionalProperties": false,
+      "properties": {
+        "intentRef": { "$ref": "#/$defs/id" },
+        "decision": { "enum": ["achieved", "partially-achieved", "not-achieved", "inconclusive", "waived"] },
+        "confidence": { "$ref": "#/$defs/score" },
+        "evidenceRefs": { "$ref": "#/$defs/refArray" },
+        "residualRisk": { "type": "string" }
+      }
+    },
+    "governanceTrigger": {
+      "type": "object",
+      "required": ["id", "reason", "severity", "status"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "reason": { "type": "string" },
+        "severity": { "enum": ["low", "medium", "high", "critical"] },
+        "status": { "enum": ["open", "reviewed", "resolved"] }
+      }
+    },
+    "reviewRun": {
+      "type": "object",
+      "required": [
+        "id",
+        "targetRef",
+        "applicabilityRuleRefs",
+        "selectedIntentRefs",
+        "selectedDecisionPatternRefs",
+        "collectedEvidenceRefs",
+        "confidence",
+        "verdicts",
+        "residualRisks",
+        "recommendations",
+        "governanceTriggerRefs"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "targetRef": { "$ref": "#/$defs/id" },
+        "applicabilityRuleRefs": { "$ref": "#/$defs/refArray" },
+        "selectedIntentRefs": { "$ref": "#/$defs/refArray" },
+        "selectedDecisionPatternRefs": { "$ref": "#/$defs/refArray" },
+        "collectedEvidenceRefs": { "$ref": "#/$defs/refArray" },
+        "confidence": { "$ref": "#/$defs/score" },
+        "verdicts": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/verdict" },
+          "minItems": 1
+        },
+        "residualRisks": {
+          "type": "array",
+          "items": { "type": "string" },
+          "minItems": 1
+        },
+        "recommendations": {
+          "type": "array",
+          "items": { "type": "string" },
+          "minItems": 1
+        },
+        "governanceTriggerRefs": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/id" }
+        }
+      }
+    }
+  }
+}

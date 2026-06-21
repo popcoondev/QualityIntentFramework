@@ -233,3 +233,69 @@ Retrospective reason:
 - Outcome `OUT-MQO1RKKB-6VQZ62` is recorded as `success`.
 - `TASK-002` is done.
 - The next frontier is explicit: add multi-expert disagreement fixtures and a larger case corpus for expert-judgment validation.
+
+## QIF v0.2 Runtime Extension
+
+This repository then opened a runtime-backed slice for QIF v0.2 discovery and application flow.
+
+Runtime session:
+
+- Session: `.aof/sessions/SESS-MQODID63-10U4EO.json`
+- Framing decision: `.aof/decisions/DEC-MQODIII3-BRTR1A.md`
+- Planning decision: `.aof/decisions/DEC-MQODJNGU-7MLA9J.md`
+
+Need validation artifacts:
+
+- Problem Statement: `.aof/artifacts/need-validation/problem-statements/PST-QIFV02-001.json`
+- Value Hypothesis: `.aof/artifacts/need-validation/value-hypotheses/VHY-QIFV02-001.json`
+- Alternative Analysis: `.aof/artifacts/need-validation/alternative-analyses/ALT-QIFV02-001.json`
+- Discovery Handoff: `.aof/artifacts/discovery/handoffs/DHO-QIFV02-001.json`
+- Need Validation Record: `.aof/artifacts/need-validation/records/NVR-QIFV02-001.json`
+- Project Charter: `.aof/artifacts/need-validation/project-charters/PCH-QIFV02-001.json`
+
+Direction artifacts:
+
+- Situation assessment: `.aof/artifacts/runtime/qif-v0.2-situation-assessment.json`
+- Planning council packet: `.aof/artifacts/council/qif-v0.2-planning-council.json`
+
+Decision reason:
+
+- The validated need was narrowed to runtime traceability from elicitation through applicability and review execution.
+- The slice explicitly rejects UI work, software-specific tooling assumptions, checklist-only quality, and expert-authority-as-truth.
+
+Review artifacts:
+
+- Review council packet: `.aof/artifacts/council/qif-v0.2-review-council.json`
+- Builder review result: `.aof/artifacts/execution/role-results/RRES-QIFV02-BUILDER-REVIEW.json`
+- Visionary review result: `.aof/artifacts/execution/role-results/RRES-QIFV02-VISIONARY-REVIEW.json`
+- Guardian review result: `.aof/artifacts/execution/role-results/RRES-QIFV02-GUARDIAN-REVIEW.json`
+- Role join: `.aof/artifacts/execution/role-joins/RJOIN-QIFV02-REVIEW.json`
+- Team output: `.aof/artifacts/execution/team-outputs/TOUT-QIFV02-REVIEW.json`
+
+Review reason:
+
+- Builder approved because runtime artifacts now exist as schemas, examples, and validator-backed packages.
+- Visionary approved because the repository now shows how knowledge is discovered, selected, and applied rather than only defining static concepts.
+- Guardian approved because applicability is explicit, activity-count misuse remains blocked, and low-confidence conflict requires governance review.
+
+Self-review artifacts:
+
+- Self audit: `.aof/context/active/framework-self-audit.json`
+- Learning loop snapshot: `.aof/context/active/learning-loop.json`
+
+Self-review reason:
+
+- QIF now has inspectable runtime artifacts from discovery through verdict and governance trigger.
+- The main remaining gap is scale: larger corpora, disagreement fixtures, and multi-run scenarios are still future work.
+
+Retrospective artifacts:
+
+- Outcome report in session: `.aof/sessions/SESS-MQODID63-10U4EO.json`
+- Completed task: `.aof/tasks/done/TASK-003.json`
+- Operator progress: `.aof/artifacts/runtime/operator-progress-qif.json`
+
+Retrospective reason:
+
+- Outcome `OUT-MQODS7F7-S470F9` is recorded as `success`.
+- `TASK-003` is done.
+- The next frontier is explicit: add larger corpora, disagreement fixtures, and multi-run runtime scenarios for QIF v0.2 validation.

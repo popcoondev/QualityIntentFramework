@@ -1,9 +1,9 @@
 {
   "goal_type": "next-value-slice",
-  "content": "Add multi-expert disagreement fixtures and a larger case corpus for expert-judgment validation.",
-  "updated_at": "2026-06-21T17:15:05.055Z",
+  "content": "Add larger corpora, disagreement fixtures, and multi-run runtime scenarios for QIF v0.2 validation.",
+  "updated_at": "2026-06-21T22:51:30.129Z",
   "agreed_with_human": null,
-  "source_session_id": "SESS-MQO1FUI2-48HHS2",
-  "source_decision_record_id": "DEC-MQO1IM30-0T04IG",
+  "source_session_id": "SESS-MQODID63-10U4EO",
+  "source_decision_record_id": "DEC-MQODJNGU-7MLA9J",
   "declared_complete_at": null
 }

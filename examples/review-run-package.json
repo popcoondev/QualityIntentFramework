@@ -1,0 +1,127 @@
+{
+  "packageType": "review-run",
+  "runtimeVersion": "0.2.0",
+  "packageId": "RRPkg-001",
+  "evaluationTargets": [
+    {
+      "id": "TGT-RR-001",
+      "title": "Maintenance restart with borderline gasket reuse proposal",
+      "domain": "maintenance",
+      "artifactType": "restart-decision",
+      "context": "Restart approval under schedule pressure",
+      "stakeholderImpact": ["operators", "maintenance team", "service customers"],
+      "operationalImpact": "Restart could proceed with elevated failure risk"
+    }
+  ],
+  "qualityIntents": [
+    {
+      "id": "QIN-RR-001",
+      "statement": "Restart decisions must be grounded in evidence that the component remains within tolerated wear and restart risk.",
+      "lossBoundary": "Restart must not rely on components already beyond tolerated wear margin."
+    },
+    {
+      "id": "QIN-RR-002",
+      "statement": "Urgency may not substitute for missing protective evidence.",
+      "lossBoundary": "Schedule pressure must not erase evidence requirements for restart safety."
+    }
+  ],
+  "decisionPatterns": [
+    {
+      "id": "PAT-RR-001",
+      "title": "Missing protective evidence blocks restart approval",
+      "applicableContext": "High operational impact with missing or weak protective evidence"
+    }
+  ],
+  "applicabilityRules": [
+    {
+      "id": "APR-RR-001",
+      "targetRef": "TGT-RR-001",
+      "matchedContext": "Restart approval under schedule pressure",
+      "matchedStakeholderRefs": ["operators", "maintenance team", "service customers"],
+      "matchedRiskRefs": ["restart-failure", "hidden-wear-risk"],
+      "matchedDomain": "maintenance",
+      "matchedLossBoundaryRefs": ["wear-margin-boundary", "restart-safety-boundary"],
+      "matchedArtifactTypes": ["restart-decision"],
+      "matchedOperationalImpacts": ["restart reliability and safety"],
+      "selectedIntentRefs": ["QIN-RR-001", "QIN-RR-002"],
+      "selectedDecisionPatternRefs": ["PAT-RR-001"],
+      "selectionRationale": "The target exposes a restart safety boundary, uses a maintenance release artifact, and carries schedule pressure that could bias evidence handling."
+    }
+  ],
+  "evidenceItems": [
+    {
+      "id": "EVD-RR-001",
+      "targetRef": "TGT-RR-001",
+      "finding": "Wear measurement is within 3 percent of the replacement threshold.",
+      "polarity": "supports",
+      "confidence": 0.78
+    },
+    {
+      "id": "EVD-RR-002",
+      "targetRef": "TGT-RR-001",
+      "finding": "No engineering waiver has been issued yet.",
+      "polarity": "contradicts",
+      "confidence": 0.84
+    },
+    {
+      "id": "EVD-RR-003",
+      "targetRef": "TGT-RR-001",
+      "finding": "Schedule pressure is cited as the main reason to reuse the part.",
+      "polarity": "contradicts",
+      "confidence": 0.8
+    }
+  ],
+  "indicators": [
+    {
+      "id": "IND-RR-001",
+      "name": "Maintenance checklist completion count",
+      "metricKind": "activity-count",
+      "interpretation": "evidence-only",
+      "linkedIntentRef": "QIN-RR-001"
+    }
+  ],
+  "governanceTriggers": [
+    {
+      "id": "GTR-RR-001",
+      "reason": "Low-confidence and conflicting restart evidence requires governance review before any waiver or approval.",
+      "severity": "high",
+      "status": "open"
+    }
+  ],
+  "reviewRuns": [
+    {
+      "id": "RRN-001",
+      "targetRef": "TGT-RR-001",
+      "applicabilityRuleRefs": ["APR-RR-001"],
+      "selectedIntentRefs": ["QIN-RR-001", "QIN-RR-002"],
+      "selectedDecisionPatternRefs": ["PAT-RR-001"],
+      "collectedEvidenceRefs": ["EVD-RR-001", "EVD-RR-002", "EVD-RR-003"],
+      "confidence": 0.49,
+      "verdicts": [
+        {
+          "intentRef": "QIN-RR-001",
+          "decision": "not-achieved",
+          "confidence": 0.52,
+          "evidenceRefs": ["EVD-RR-001", "EVD-RR-002"],
+          "residualRisk": "Restart failure probability remains elevated because wear is borderline and waiver evidence is absent."
+        },
+        {
+          "intentRef": "QIN-RR-002",
+          "decision": "inconclusive",
+          "confidence": 0.46,
+          "evidenceRefs": ["EVD-RR-001", "EVD-RR-003"],
+          "residualRisk": "Schedule pressure may be biasing the decision path."
+        }
+      ],
+      "residualRisks": [
+        "Borderline wear could translate into post-restart failure.",
+        "Urgency pressure may override proper evidence discipline."
+      ],
+      "recommendations": [
+        "Do not approve restart until engineering waiver or part replacement evidence exists.",
+        "Escalate to governance review because evidence conflicts and confidence is low."
+      ],
+      "governanceTriggerRefs": ["GTR-RR-001"]
+    }
+  ]
+}

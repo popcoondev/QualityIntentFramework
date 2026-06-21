@@ -1,9 +1,9 @@
 {
   "goal_type": "operating-goal",
-  "content": "Convert tacit expert judgments into case-grounded, reproducible decision patterns and quality intent derivations that humans and AI can apply to new cases with explicit cues, concerns, loss boundaries, evidence needs, and governance.",
-  "updated_at": "2026-06-21T17:08:07.120Z",
+  "content": "Make QIF runtime-executable from discovery through applicability and review execution by capturing discovery sessions, organizational quality culture, evaluation targets, explicit applicability rules, and evidence-backed review runs with governance triggers.",
+  "updated_at": "2026-06-21T22:44:50.961Z",
   "agreed_with_human": true,
-  "source_session_id": "SESS-MQO1FUI2-48HHS2",
-  "source_decision_record_id": "DEC-MQO1IM30-0T04IG",
+  "source_session_id": "SESS-MQODID63-10U4EO",
+  "source_decision_record_id": "DEC-MQODJNGU-7MLA9J",
   "declared_complete_at": null
 }

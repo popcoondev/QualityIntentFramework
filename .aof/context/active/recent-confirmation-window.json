@@ -1,36 +1,36 @@
 {
   "window_type": "recent-confirmation-window",
-  "updated_at": "2026-06-21T17:15:05.054Z",
+  "updated_at": "2026-06-21T22:51:30.129Z",
   "entries": [
     {
-      "question": "How should improvement success be judged: which metric or end state matters most?",
-      "answer": "Success: a non-expert human or AI agent can apply extracted decision patterns to unseen cases with acceptable agreement, explicit cues, concerns, loss boundaries, applicability limits, evidence needs, counterexamples, and governance-based revision.",
-      "recorded_at": "2026-06-21T17:06:18.428Z",
-      "expectation_state": "runtime captured first-round clarification answers and can proceed to need validation",
-      "mismatch_state": null,
-      "scale_direction": "complete need validation before planning",
-      "source_session_id": "SESS-MQO1FUI2-48HHS2",
-      "source_decision_record_id": null
-    },
-    {
       "question": "need validation で何が確定したか",
-      "answer": "The raw preservation request was reframed from generic know-how capture into a reproducible decision-pattern framework grounded in concrete judgments and bounded by governance.",
-      "recorded_at": "2026-06-21T17:08:07.133Z",
+      "answer": "The request was narrowed from a broad version bump into a runtime slice that makes knowledge elicitation, target selection, and verdict execution inspectable end to end.",
+      "recorded_at": "2026-06-21T22:44:50.962Z",
       "expectation_state": "validated",
       "mismatch_state": null,
       "scale_direction": "advance toward planning",
-      "source_session_id": "SESS-MQO1FUI2-48HHS2",
-      "source_decision_record_id": "DEC-MQO1IM30-0T04IG"
+      "source_session_id": "SESS-MQODID63-10U4EO",
+      "source_decision_record_id": "DEC-MQODJNGU-7MLA9J"
     },
     {
       "question": "framework self-audit で次に残る gap は何か",
-      "answer": "The baseline still uses a compact synthetic corpus; it does not yet include disagreement-rate studies or a larger real organizational case library.",
-      "recorded_at": "2026-06-21T17:15:05.054Z",
-      "expectation_state": "The expert judgment extension now has a domain-general entity model, workflows, schema, sample cross-domain package, and validator connected to QIF derivation.",
-      "mismatch_state": "The baseline still uses a compact synthetic corpus; it does not yet include disagreement-rate studies or a larger real organizational case library.",
-      "scale_direction": "Add multi-expert disagreement fixtures and a real or synthetic larger case corpus for inference and reproduction stress-testing.",
-      "source_session_id": "SESS-MQO1FUI2-48HHS2",
-      "source_decision_record_id": "DEC-MQO1IM30-0T04IG"
+      "answer": "The runtime baseline still relies on compact synthetic examples rather than larger real or synthetic multi-organization corpora with disagreement analysis.",
+      "recorded_at": "2026-06-21T22:51:30.062Z",
+      "expectation_state": "QIF now includes runtime artifacts for discovery sessions, quality culture aggregation, evaluation targets, applicability rules, and review runs with end-to-end verifier support.",
+      "mismatch_state": "The runtime baseline still relies on compact synthetic examples rather than larger real or synthetic multi-organization corpora with disagreement analysis.",
+      "scale_direction": "Add larger case corpora, disagreement fixtures, and multiple review runs per domain to stress-test applicability and governance behavior.",
+      "source_session_id": "SESS-MQODID63-10U4EO",
+      "source_decision_record_id": "DEC-MQODJNGU-7MLA9J"
+    },
+    {
+      "question": "framework self-audit で次に残る gap は何か",
+      "answer": "The runtime baseline still relies on compact synthetic examples rather than larger real or synthetic multi-organization corpora with disagreement analysis.",
+      "recorded_at": "2026-06-21T22:51:30.129Z",
+      "expectation_state": "QIF now includes runtime artifacts for discovery sessions, quality culture aggregation, evaluation targets, applicability rules, and review runs with end-to-end verifier support.",
+      "mismatch_state": "The runtime baseline still relies on compact synthetic examples rather than larger real or synthetic multi-organization corpora with disagreement analysis.",
+      "scale_direction": "Add larger case corpora, disagreement fixtures, and multiple review runs per domain to stress-test applicability and governance behavior.",
+      "source_session_id": "SESS-MQODID63-10U4EO",
+      "source_decision_record_id": "DEC-MQODJNGU-7MLA9J"
     }
   ]
 }

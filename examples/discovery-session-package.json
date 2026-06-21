@@ -1,0 +1,115 @@
+{
+  "packageType": "discovery-session",
+  "runtimeVersion": "0.2.0",
+  "packageId": "DSPKG-001",
+  "experts": [
+    { "id": "EXP-SW-001", "name": "Senior reviewer", "role": "reviewer", "domain": "software" },
+    { "id": "EXP-OPS-001", "name": "Shift supervisor", "role": "operator", "domain": "service-operations" }
+  ],
+  "cases": [
+    {
+      "id": "CAS-DS-001",
+      "title": "Permission broadening without rationale",
+      "domain": "software",
+      "context": "Code review for an authorization change",
+      "facts": [
+        "Tests pass.",
+        "Authorization scope broadens.",
+        "Threat rationale is absent."
+      ]
+    },
+    {
+      "id": "CAS-DS-002",
+      "title": "Dashboard healthy but local inspection stale",
+      "domain": "service-operations",
+      "context": "Night-shift decision about skipping field confirmation",
+      "facts": [
+        "Dashboard is normal.",
+        "Manual inspection is stale.",
+        "Service continuation is requested."
+      ]
+    }
+  ],
+  "expertJudgments": [
+    {
+      "id": "JDG-DS-001",
+      "caseRef": "CAS-DS-001",
+      "expertRef": "EXP-SW-001",
+      "judgment": "conditionally-acceptable",
+      "cueRefs": ["CUE-DS-001"],
+      "concernRef": "CON-DS-001",
+      "lossBoundaryRef": "LSB-DS-001",
+      "confidence": 0.88
+    },
+    {
+      "id": "JDG-DS-002",
+      "caseRef": "CAS-DS-002",
+      "expertRef": "EXP-OPS-001",
+      "judgment": "unacceptable",
+      "cueRefs": ["CUE-DS-002"],
+      "concernRef": "CON-DS-002",
+      "lossBoundaryRef": "LSB-DS-002",
+      "confidence": 0.83
+    }
+  ],
+  "cues": [
+    { "id": "CUE-DS-001", "statement": "Scope broadens without explicit threat rationale", "concernRef": "CON-DS-001" },
+    { "id": "CUE-DS-002", "statement": "Protective local evidence is stale even though remote signals look normal", "concernRef": "CON-DS-002" }
+  ],
+  "concerns": [
+    { "id": "CON-DS-001", "statement": "Unauthorized access may be normalized through under-explained changes.", "lossBoundaryRef": "LSB-DS-001" },
+    { "id": "CON-DS-002", "statement": "Operational failure may be hidden when field state is unknown.", "lossBoundaryRef": "LSB-DS-002" }
+  ],
+  "lossBoundaries": [
+    { "id": "LSB-DS-001", "statement": "No user may gain access without explicit rationale and negative evidence.", "severity": "critical" },
+    { "id": "LSB-DS-002", "statement": "Service must not continue when local condition is materially unknown.", "severity": "high" }
+  ],
+  "decisionPatterns": [
+    {
+      "id": "PAT-DS-001",
+      "title": "Missing protective evidence blocks acceptance even when surrounding signals are positive",
+      "sourceJudgmentRefs": ["JDG-DS-001", "JDG-DS-002"],
+      "typicalDecision": "unacceptable",
+      "confidence": 0.84
+    }
+  ],
+  "discoverySessions": [
+    {
+      "id": "DSE-001",
+      "expertRef": "EXP-SW-001",
+      "caseRefs": ["CAS-DS-001"],
+      "questionLog": [
+        { "question": "Is this case acceptable, unacceptable, or conditionally acceptable?", "rawAnswer": "Conditionally acceptable." },
+        { "question": "What changed your judgment?", "rawAnswer": "The missing rationale made the passing tests insufficient." },
+        { "question": "What would a junior person likely miss here?", "rawAnswer": "They would stop at the green test signal." }
+      ],
+      "judgmentRefs": ["JDG-DS-001"],
+      "extractedCueRefs": ["CUE-DS-001"],
+      "extractedConcernRefs": ["CON-DS-001"],
+      "mappedLossBoundaryRefs": ["LSB-DS-001"],
+      "derivedDecisionPatternRefs": ["PAT-DS-001"],
+      "confidence": 0.85,
+      "unresolvedAmbiguity": [
+        "Need more cross-domain examples before treating the pattern as universal."
+      ],
+      "sessionVerdict": "Pattern candidate is strong but still needs comparison."
+    },
+    {
+      "id": "DSE-002",
+      "expertRef": "EXP-OPS-001",
+      "caseRefs": ["CAS-DS-002"],
+      "questionLog": [
+        { "question": "What did you notice first?", "rawAnswer": "The inspection evidence was stale." },
+        { "question": "What failure are you trying to avoid?", "rawAnswer": "Running with unknown field state." }
+      ],
+      "judgmentRefs": ["JDG-DS-002"],
+      "extractedCueRefs": ["CUE-DS-002"],
+      "extractedConcernRefs": ["CON-DS-002"],
+      "mappedLossBoundaryRefs": ["LSB-DS-002"],
+      "derivedDecisionPatternRefs": ["PAT-DS-001"],
+      "confidence": 0.82,
+      "unresolvedAmbiguity": [],
+      "sessionVerdict": "Pattern candidate is reinforced."
+    }
+  ]
+}

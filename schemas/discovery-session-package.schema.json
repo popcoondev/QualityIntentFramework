@@ -1,0 +1,212 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/qif/schemas/discovery-session-package.schema.json",
+  "title": "QIF Discovery Session Package",
+  "type": "object",
+  "required": [
+    "packageType",
+    "runtimeVersion",
+    "packageId",
+    "experts",
+    "cases",
+    "expertJudgments",
+    "cues",
+    "concerns",
+    "lossBoundaries",
+    "decisionPatterns",
+    "discoverySessions"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "packageType": { "const": "discovery-session" },
+    "runtimeVersion": { "type": "string" },
+    "packageId": { "type": "string" },
+    "experts": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/expert" }
+    },
+    "cases": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/case" }
+    },
+    "expertJudgments": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/expertJudgment" }
+    },
+    "cues": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/cue" }
+    },
+    "concerns": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/concern" }
+    },
+    "lossBoundaries": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/lossBoundary" }
+    },
+    "decisionPatterns": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/decisionPattern" }
+    },
+    "discoverySessions": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/discoverySession" }
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Z]+-[A-Z0-9-]+$"
+    },
+    "refArray": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/id" },
+      "minItems": 1
+    },
+    "score": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "expert": {
+      "type": "object",
+      "required": ["id", "name", "role", "domain"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "name": { "type": "string" },
+        "role": { "type": "string" },
+        "domain": { "type": "string" }
+      }
+    },
+    "case": {
+      "type": "object",
+      "required": ["id", "title", "domain", "context", "facts"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "title": { "type": "string" },
+        "domain": { "type": "string" },
+        "context": { "type": "string" },
+        "facts": {
+          "type": "array",
+          "items": { "type": "string" },
+          "minItems": 1
+        }
+      }
+    },
+    "expertJudgment": {
+      "type": "object",
+      "required": ["id", "caseRef", "expertRef", "judgment", "cueRefs", "concernRef", "lossBoundaryRef", "confidence"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "caseRef": { "$ref": "#/$defs/id" },
+        "expertRef": { "$ref": "#/$defs/id" },
+        "judgment": { "enum": ["acceptable", "unacceptable", "conditionally-acceptable"] },
+        "cueRefs": { "$ref": "#/$defs/refArray" },
+        "concernRef": { "$ref": "#/$defs/id" },
+        "lossBoundaryRef": { "$ref": "#/$defs/id" },
+        "confidence": { "$ref": "#/$defs/score" }
+      }
+    },
+    "cue": {
+      "type": "object",
+      "required": ["id", "statement", "concernRef"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "statement": { "type": "string" },
+        "concernRef": { "$ref": "#/$defs/id" }
+      }
+    },
+    "concern": {
+      "type": "object",
+      "required": ["id", "statement", "lossBoundaryRef"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "statement": { "type": "string" },
+        "lossBoundaryRef": { "$ref": "#/$defs/id" }
+      }
+    },
+    "lossBoundary": {
+      "type": "object",
+      "required": ["id", "statement", "severity"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "statement": { "type": "string" },
+        "severity": { "enum": ["low", "medium", "high", "critical"] }
+      }
+    },
+    "decisionPattern": {
+      "type": "object",
+      "required": ["id", "title", "sourceJudgmentRefs", "typicalDecision", "confidence"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "title": { "type": "string" },
+        "sourceJudgmentRefs": { "$ref": "#/$defs/refArray" },
+        "typicalDecision": { "enum": ["acceptable", "unacceptable", "conditionally-acceptable"] },
+        "confidence": { "$ref": "#/$defs/score" }
+      }
+    },
+    "questionLog": {
+      "type": "object",
+      "required": ["question", "rawAnswer"],
+      "additionalProperties": false,
+      "properties": {
+        "question": { "type": "string" },
+        "rawAnswer": { "type": "string" }
+      }
+    },
+    "discoverySession": {
+      "type": "object",
+      "required": [
+        "id",
+        "expertRef",
+        "caseRefs",
+        "questionLog",
+        "judgmentRefs",
+        "extractedCueRefs",
+        "extractedConcernRefs",
+        "mappedLossBoundaryRefs",
+        "derivedDecisionPatternRefs",
+        "confidence",
+        "unresolvedAmbiguity"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "expertRef": { "$ref": "#/$defs/id" },
+        "caseRefs": { "$ref": "#/$defs/refArray" },
+        "questionLog": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/questionLog" },
+          "minItems": 1
+        },
+        "judgmentRefs": { "$ref": "#/$defs/refArray" },
+        "extractedCueRefs": { "$ref": "#/$defs/refArray" },
+        "extractedConcernRefs": { "$ref": "#/$defs/refArray" },
+        "mappedLossBoundaryRefs": { "$ref": "#/$defs/refArray" },
+        "derivedDecisionPatternRefs": { "$ref": "#/$defs/refArray" },
+        "confidence": { "$ref": "#/$defs/score" },
+        "unresolvedAmbiguity": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "sessionVerdict": { "type": "string" }
+      }
+    }
+  }
+}
