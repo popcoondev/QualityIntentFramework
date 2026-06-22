@@ -1,9 +1,9 @@
 {
   "goal_type": "next-value-slice",
-  "content": "Add larger corpora, disagreement fixtures, and multi-run runtime scenarios for QIF v0.2 validation.",
-  "updated_at": "2026-06-21T22:51:30.129Z",
+  "content": "After v0.2.1 release, open v0.2.2 cleanup for canonical entity cores, package composition, cross-package lineage, and negative verifier fixtures.",
+  "updated_at": "2026-06-22T01:47:03.324Z",
   "agreed_with_human": null,
-  "source_session_id": "SESS-MQODID63-10U4EO",
-  "source_decision_record_id": "DEC-MQODJNGU-7MLA9J",
+  "source_session_id": "SESS-MQOJRHLV-HVR0SV",
+  "source_decision_record_id": "DEC-MQOJU639-0K81F5",
   "declared_complete_at": null
 }

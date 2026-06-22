@@ -2,38 +2,38 @@
   "snapshot_type": "aof-learning-loop",
   "snapshot_format_version": 1,
   "organization_ref": ".aof/organization.json",
-  "generated_at": "2026-06-21T22:51:44.378Z",
+  "generated_at": "2026-06-22T01:47:08.956Z",
   "latest_outcome": {
-    "source_session_id": "SESS-MQODID63-10U4EO",
-    "report_id": "OUT-MQODS7F7-S470F9",
+    "source_session_id": "SESS-MQOJRHLV-HVR0SV",
+    "report_id": "OUT-MQOK1YXK-P0686H",
     "result": "success",
-    "observed_at": "2026-06-21T22:51:30.066Z",
-    "note": "Delivered QIF v0.2 runtime artifacts, schemas, examples, verifier updates, changelog, and AOF evidence for discovery through application.",
-    "signal_ref": ".aof/artifacts/execution/team-outputs/TOUT-QIFV02-REVIEW.json"
+    "observed_at": "2026-06-22T01:47:03.319Z",
+    "note": "QIF v0.2.1 release readiness completed: validated need, charter, council review, release notes, npm test, AOF checks, and absence checks for v0.2.1 tag/release are complete. Git commit/tag/push/GitHub Release execute from this baseline.",
+    "signal_ref": "REL-QIFV021R-READY"
   },
   "latest_self_audit": {
-    "audit_id": "FSA-QIFV02-001",
-    "recorded_at": "2026-06-21T22:51:30.126Z",
-    "summary": "QIF now includes runtime artifacts for discovery sessions, quality culture aggregation, evaluation targets, applicability rules, and review runs with end-to-end verifier support.",
-    "detected_gap": "The runtime baseline still relies on compact synthetic examples rather than larger real or synthetic multi-organization corpora with disagreement analysis.",
-    "result_state": "active",
-    "next_action": "Add larger case corpora, disagreement fixtures, and multiple review runs per domain to stress-test applicability and governance behavior.",
+    "audit_id": "FSA-QIFV021R-001",
+    "recorded_at": "2026-06-22T01:47:03.319Z",
+    "summary": "Release baseline is validated, scoped, council-approved, and verification-gated. The release must preserve verifier-boundary language and avoid new feature work.",
+    "detected_gap": "AOF release-state-refresh is unavailable in this managed project because contract-governance-to-release is not configured.",
+    "result_state": "stable",
+    "next_action": "Use git tag, origin push, and GitHub Release as the authoritative release publication path.",
     "related_task_ids": [
-      "TASK-003"
+      "TASK-007"
     ]
   },
   "current_next_value_slice": {
-    "content": "Add larger corpora, disagreement fixtures, and multi-run runtime scenarios for QIF v0.2 validation.",
-    "updated_at": "2026-06-21T22:51:30.129Z",
+    "content": "After v0.2.1 release, open v0.2.2 cleanup for canonical entity cores, package composition, cross-package lineage, and negative verifier fixtures.",
+    "updated_at": "2026-06-22T01:47:03.324Z",
     "declared_complete_at": null,
-    "source_session_id": "SESS-MQODID63-10U4EO",
-    "source_decision_record_id": "DEC-MQODJNGU-7MLA9J"
+    "source_session_id": "SESS-MQOJRHLV-HVR0SV",
+    "source_decision_record_id": "DEC-MQOJU639-0K81F5"
   },
   "improvement_proposal": {
     "proposal_basis": "framework-self-audit",
-    "proposed_focus": "Add larger case corpora, disagreement fixtures, and multiple review runs per domain to stress-test applicability and governance behavior.",
+    "proposed_focus": "Use git tag, origin push, and GitHub Release as the authoritative release publication path.",
     "related_task_ids": [
-      "TASK-003"
+      "TASK-007"
     ],
     "open_task_count": 0
   },
@@ -41,11 +41,11 @@
     "has_outcome_evidence": true,
     "has_self_audit": true,
     "has_next_value_slice": true,
-    "loop_state": "improving"
+    "loop_state": "stable"
   },
   "observations": [
-    "Current next value slice: Add larger corpora, disagreement fixtures, and multi-run runtime scenarios for QIF v0.2 validation.",
-    "Latest self-audit next action: Add larger case corpora, disagreement fixtures, and multiple review runs per domain to stress-test applicability and governance behavior.",
+    "Current next value slice: After v0.2.1 release, open v0.2.2 cleanup for canonical entity cores, package composition, cross-package lineage, and negative verifier fixtures.",
+    "Latest self-audit next action: Use git tag, origin push, and GitHub Release as the authoritative release publication path.",
     "Latest outcome result: success"
   ]
 }

@@ -65,6 +65,7 @@
       "required": [
         "id",
         "name",
+        "aggregationRole",
         "nonNegotiableLossBoundaryRefs",
         "recurringFears",
         "preferredEvidence",
@@ -80,6 +81,7 @@
       "properties": {
         "id": { "$ref": "#/$defs/id" },
         "name": { "type": "string" },
+        "aggregationRole": { "const": "context-only" },
         "nonNegotiableLossBoundaryRefs": { "$ref": "#/$defs/refArray" },
         "recurringFears": {
           "type": "array",

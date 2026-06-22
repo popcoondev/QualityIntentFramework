@@ -6,11 +6,12 @@ QIF does not define quality as output volume. Page count, review count, and test
 
 ## Current Baseline
 
-This repository contains the first executable QIF baseline:
+This repository contains the executable QIF baseline through v0.2.1:
 
 - Human-readable framework specification: `docs/qif-operational-framework.md`
 - Expert judgment specification: `docs/expert-judgment-framework.md`
 - QIF v0.2 runtime specification: `docs/qif-v0.2-discovery-application-runtime.md`
+- QIF v0.2.1 consolidation review: `docs/qif-v0.2.1-consolidation-review.md`
 - Quality theory summary: `docs/quality-theory-report.md`
 - Canonical package schema: `schemas/qif-package.schema.json`
 - Expert judgment schema: `schemas/expert-judgment-package.schema.json`
@@ -60,12 +61,18 @@ The expert judgment verifier checks:
 The runtime verifier checks:
 
 - every Discovery Session links to cases and expert judgments
+- every Question Log Entry and Raw Expert Answer is structured and traceable
+- every Extraction Step links raw expert answers to derived entities
 - every extracted Cue links to a Concern
 - every Concern links to a Loss Boundary
 - every derived Decision Pattern links back to source judgments
-- every Organizational Quality Culture entry is grounded in multiple patterns or marked provisional
+- Quality Intents may be derived directly from Decision Patterns
+- every Organizational Quality Culture entry is grounded in multiple patterns or marked provisional, and is treated as aggregation context
 - every Evaluation Target has context, stakeholder impact, and domain
-- every Review Run uses explicit applicability rules
+- every Review Run uses executable Applicability Rules through target-specific Applicability Decisions
 - every Review Run verdict links to evidence
+- review confidence is reproducible from evidence inputs, confidence policies, verdict aggregation rules, and review-run aggregation rules
 - no activity-count metric is treated as quality itself
-- low-confidence or conflicting review results trigger governance review
+- low-confidence, conflicting, or context-mismatched review results trigger governance review
+
+The verifier enforces structural integrity, traceability, reference resolution, confidence reproducibility, and rule compliance. It does not prove semantic truth; semantic validity requires expert review, reproduction tests, operational feedback, and governance.

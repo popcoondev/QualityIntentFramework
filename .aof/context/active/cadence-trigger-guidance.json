@@ -1,6 +1,6 @@
 {
   "guidance_type": "cadence-trigger-guidance",
-  "recorded_at": "2026-06-21T22:51:30.131Z",
+  "recorded_at": "2026-06-22T01:47:03.327Z",
   "open_task_count": 0,
   "retire_review_candidate_ids": [],
   "trigger_state": "follow-through-recommended",
@@ -17,6 +17,6 @@
     }
   ],
   "summary": "Cadence guidance recommends: run alignment-pulse.",
-  "source_session_id": "SESS-MQODID63-10U4EO",
-  "source_decision_record_id": "DEC-MQODJNGU-7MLA9J"
+  "source_session_id": "SESS-MQOJRHLV-HVR0SV",
+  "source_decision_record_id": "DEC-MQOJU639-0K81F5"
 }

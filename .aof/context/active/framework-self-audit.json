@@ -1,15 +1,15 @@
 {
   "audit_type": "framework-self-audit",
-  "recorded_at": "2026-06-21T22:51:30.126Z",
-  "audit_id": "FSA-QIFV02-001",
-  "scope": "QIF v0.2 discovery and application runtime self-review",
-  "summary": "QIF now includes runtime artifacts for discovery sessions, quality culture aggregation, evaluation targets, applicability rules, and review runs with end-to-end verifier support.",
-  "detected_gap": "The runtime baseline still relies on compact synthetic examples rather than larger real or synthetic multi-organization corpora with disagreement analysis.",
-  "result_state": "active",
-  "next_action": "Add larger case corpora, disagreement fixtures, and multiple review runs per domain to stress-test applicability and governance behavior.",
+  "recorded_at": "2026-06-22T01:47:03.319Z",
+  "audit_id": "FSA-QIFV021R-001",
+  "scope": "QIF v0.2.1 release readiness",
+  "summary": "Release baseline is validated, scoped, council-approved, and verification-gated. The release must preserve verifier-boundary language and avoid new feature work.",
+  "detected_gap": "AOF release-state-refresh is unavailable in this managed project because contract-governance-to-release is not configured.",
+  "result_state": "stable",
+  "next_action": "Use git tag, origin push, and GitHub Release as the authoritative release publication path.",
   "related_task_ids": [
-    "TASK-003"
+    "TASK-007"
   ],
-  "source_session_id": "SESS-MQODID63-10U4EO",
-  "source_decision_record_id": "DEC-MQODJNGU-7MLA9J"
+  "source_session_id": "SESS-MQOJRHLV-HVR0SV",
+  "source_decision_record_id": "DEC-MQOJU639-0K81F5"
 }

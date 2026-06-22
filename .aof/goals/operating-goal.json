@@ -1,9 +1,9 @@
 {
   "goal_type": "operating-goal",
-  "content": "Make QIF runtime-executable from discovery through applicability and review execution by capturing discovery sessions, organizational quality culture, evaluation targets, explicit applicability rules, and evidence-backed review runs with governance triggers.",
-  "updated_at": "2026-06-21T22:44:50.961Z",
+  "content": "Publish the accepted QIF v0.2.1 runtime, schema, verifier, example, documentation, consolidation review, and AOF evidence as an immutable committed tag and GitHub Release.",
+  "updated_at": "2026-06-22T01:40:59.351Z",
   "agreed_with_human": true,
-  "source_session_id": "SESS-MQODID63-10U4EO",
-  "source_decision_record_id": "DEC-MQODJNGU-7MLA9J",
+  "source_session_id": "SESS-MQOJRHLV-HVR0SV",
+  "source_decision_record_id": "DEC-MQOJU639-0K81F5",
   "declared_complete_at": null
 }

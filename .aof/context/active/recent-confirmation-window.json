@@ -1,36 +1,36 @@
 {
   "window_type": "recent-confirmation-window",
-  "updated_at": "2026-06-21T22:51:30.129Z",
+  "updated_at": "2026-06-22T01:47:03.323Z",
   "entries": [
     {
+      "question": "How should improvement success be judged: which metric or end state matters most?",
+      "answer": "Success is judged by npm test passing, AOF structural checks passing, a clean committed release baseline, pushed tag v0.2.1, and a GitHub Release that references the validated v0.2.1 runtime/consolidation state.",
+      "recorded_at": "2026-06-22T01:39:40.565Z",
+      "expectation_state": "runtime captured first-round clarification answers and can proceed to need validation",
+      "mismatch_state": null,
+      "scale_direction": "complete need validation before planning",
+      "source_session_id": "SESS-MQOJRHLV-HVR0SV",
+      "source_decision_record_id": null
+    },
+    {
       "question": "need validation で何が確定したか",
-      "answer": "The request was narrowed from a broad version bump into a runtime slice that makes knowledge elicitation, target selection, and verdict execution inspectable end to end.",
-      "recorded_at": "2026-06-21T22:44:50.962Z",
+      "answer": "The release request is valid because v0.2.1 hardening and consolidation are complete; release should proceed only after npm and AOF checks pass and before v0.3 pilot work begins.",
+      "recorded_at": "2026-06-22T01:40:59.352Z",
       "expectation_state": "validated",
       "mismatch_state": null,
       "scale_direction": "advance toward planning",
-      "source_session_id": "SESS-MQODID63-10U4EO",
-      "source_decision_record_id": "DEC-MQODJNGU-7MLA9J"
+      "source_session_id": "SESS-MQOJRHLV-HVR0SV",
+      "source_decision_record_id": "DEC-MQOJU639-0K81F5"
     },
     {
       "question": "framework self-audit で次に残る gap は何か",
-      "answer": "The runtime baseline still relies on compact synthetic examples rather than larger real or synthetic multi-organization corpora with disagreement analysis.",
-      "recorded_at": "2026-06-21T22:51:30.062Z",
-      "expectation_state": "QIF now includes runtime artifacts for discovery sessions, quality culture aggregation, evaluation targets, applicability rules, and review runs with end-to-end verifier support.",
-      "mismatch_state": "The runtime baseline still relies on compact synthetic examples rather than larger real or synthetic multi-organization corpora with disagreement analysis.",
-      "scale_direction": "Add larger case corpora, disagreement fixtures, and multiple review runs per domain to stress-test applicability and governance behavior.",
-      "source_session_id": "SESS-MQODID63-10U4EO",
-      "source_decision_record_id": "DEC-MQODJNGU-7MLA9J"
-    },
-    {
-      "question": "framework self-audit で次に残る gap は何か",
-      "answer": "The runtime baseline still relies on compact synthetic examples rather than larger real or synthetic multi-organization corpora with disagreement analysis.",
-      "recorded_at": "2026-06-21T22:51:30.129Z",
-      "expectation_state": "QIF now includes runtime artifacts for discovery sessions, quality culture aggregation, evaluation targets, applicability rules, and review runs with end-to-end verifier support.",
-      "mismatch_state": "The runtime baseline still relies on compact synthetic examples rather than larger real or synthetic multi-organization corpora with disagreement analysis.",
-      "scale_direction": "Add larger case corpora, disagreement fixtures, and multiple review runs per domain to stress-test applicability and governance behavior.",
-      "source_session_id": "SESS-MQODID63-10U4EO",
-      "source_decision_record_id": "DEC-MQODJNGU-7MLA9J"
+      "answer": "AOF release-state-refresh is unavailable in this managed project because contract-governance-to-release is not configured.",
+      "recorded_at": "2026-06-22T01:47:03.323Z",
+      "expectation_state": "Release baseline is validated, scoped, council-approved, and verification-gated. The release must preserve verifier-boundary language and avoid new feature work.",
+      "mismatch_state": "AOF release-state-refresh is unavailable in this managed project because contract-governance-to-release is not configured.",
+      "scale_direction": "Use git tag, origin push, and GitHub Release as the authoritative release publication path.",
+      "source_session_id": "SESS-MQOJRHLV-HVR0SV",
+      "source_decision_record_id": "DEC-MQOJU639-0K81F5"
     }
   ]
 }

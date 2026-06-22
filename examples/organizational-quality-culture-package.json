@@ -1,6 +1,6 @@
 {
   "packageType": "organizational-quality-culture",
-  "runtimeVersion": "0.2.0",
+  "runtimeVersion": "0.2.1",
   "packageId": "CULPKG-001",
   "lossBoundaries": [
     { "id": "LSB-CUL-001", "statement": "No boundary-protective decision may proceed without evidence close to the protected harm." },
@@ -15,6 +15,7 @@
     {
       "id": "CUL-001",
       "name": "Boundary-protective core culture",
+      "aggregationRole": "context-only",
       "nonNegotiableLossBoundaryRefs": ["LSB-CUL-001", "LSB-CUL-002"],
       "recurringFears": ["Silent broadening", "unknown state under time pressure", "authority bypass by urgency"],
       "preferredEvidence": ["Negative evidence for excluded harms", "fresh local confirmation", "documented waiver records"],
@@ -29,6 +30,7 @@
     {
       "id": "CUL-002",
       "name": "Customer-support exception subgroup",
+      "aggregationRole": "context-only",
       "nonNegotiableLossBoundaryRefs": ["LSB-CUL-002"],
       "recurringFears": ["Rigid policy can worsen customer harm if escalation is too slow."],
       "preferredEvidence": ["Customer impact trace", "supervisor acknowledgement"],
